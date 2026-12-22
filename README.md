@@ -8,6 +8,11 @@ NVIDIA drivers that Steam had pulled in (see
 [omarchy-steam-nvidia-cleanup](https://github.com/Thomster/omarchy-steam-nvidia-cleanup)),
 to confirm the AMD side still works and keep watching it after updates.
 
+The iMac18,3 (2017, Radeon Pro 580, PCI ID `1002:67df`) uses the same
+driver stack, so it needs no separate version. All checks pass there on
+kernel 7.3.10 (the 32-bit Vulkan check wasn't needed: no Steam). Mesa
+reports its GPU as a "Radeon Pro 580X" too.
+
 No bar icon, no UI. 30 seconds after login and then hourly it runs the
 check below. If something fails it sends one notification per boot. The
 hourly re-runs catch amdgpu errors that only show up under load, like a
